@@ -17,9 +17,12 @@ repeating their rules here:
    `init-agents-md` first.
 2. **Clarify:** Run `grill-prompt` to resolve material ambiguities before
    planning.
-3. **Research, Plan & Build:** Use Antigravity's built-in `research` (if broad
-   exploration is needed), `/plan` (pause for user approval when non-trivial),
-   build, and run the verification commands from `AGENTS.md` until passing.
+3. **Research, Plan, Build & Verify (Autonomous):** Once `grill-prompt` settles
+   the direction, proceed without pausing for plan or intermediate approvals:
+   use Antigravity's built-in `research` (if broad exploration is needed),
+   plan, build, and run the verification commands from `AGENTS.md` until passing.
+   Only block on the user for irreversible actions (e.g., force-push, deleting
+   data) or a surprise that invalidates the agreed goal.
 4. **Clean Up:** Run `no-comments` on the diff to remove workarounds and encode
    any constraint comments.
 5. **Review:** Run `code-review` on the diff and address any real issues found.
