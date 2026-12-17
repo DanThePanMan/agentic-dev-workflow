@@ -39,8 +39,10 @@ easily infer from reading code:
   - Keep layers shallow, collapse one-caller wrappers, and use clear,
     self-explanatory file and symbol names.
   - Run the relevant tests, typecheck, and lint after edits and fix failures
-    before finishing (and verify UI changes in the `browser` subagent when
-    applicable).
+    before finishing. Verify runtime and UI behavior yourself (via
+    integration/E2E tests, the `browser` subagent, or driving the app/API
+    directly)—do not punt checks to manual testing unless a hard environment
+    boundary prevents running them.
   Point to deeper docs (`docs/...`) via links instead of pasting them inline.
 
 ## 3. What to Leave Out

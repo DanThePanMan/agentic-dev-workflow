@@ -21,8 +21,10 @@ repeating their rules here:
    the direction, proceed without pausing for plan or intermediate approvals:
    use Antigravity's built-in `research` (if broad exploration is needed),
    plan, build, and run the verification commands from `AGENTS.md` until passing.
-   Only block on the user for irreversible actions (e.g., force-push, deleting
-   data) or a surprise that invalidates the agreed goal.
+   Verify runtime and UI behavior yourself (tests, `browser` subagent, or
+   driving the app/API directly) rather than punting to manual testing. Only
+   block on the user for irreversible actions (e.g., force-push, deleting data)
+   or a surprise that invalidates the agreed goal.
 4. **Clean Up:** Run `no-comments` on the diff to remove workarounds and encode
    any constraint comments.
 5. **Review:** Run `code-review` on the diff and address any real issues found.
