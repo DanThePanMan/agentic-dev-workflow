@@ -34,10 +34,14 @@ easily infer from reading code:
   structure or lint checks have gaps that make code hard to trace, suggest
   improvements or wire up structural lint rules rather than documenting chaos.
 - **Repo-Specific Conventions & Gotchas:** Non-obvious rules, boundaries, or
-  sharp edges. Include core workflow rules (no comments in code so workarounds
-  don't get treated as rules; keep layers shallow, collapse one-caller wrappers,
-  and use clear, self-explanatory file and symbol names). Point to deeper docs
-  (`docs/...`) via links instead of pasting them inline.
+  sharp edges. Include core workflow rules:
+  - Write no comments in code so workarounds don't get treated as rules.
+  - Keep layers shallow, collapse one-caller wrappers, and use clear,
+    self-explanatory file and symbol names.
+  - Run the relevant tests, typecheck, and lint after edits and fix failures
+    before finishing (and verify UI changes in the `browser` subagent when
+    applicable).
+  Point to deeper docs (`docs/...`) via links instead of pasting them inline.
 
 ## 3. What to Leave Out
 
