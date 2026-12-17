@@ -35,6 +35,7 @@ A lean set of Antigravity workspace skills in [`.agents/skills/`](.agents/skills
 | `no-comments` | Before review or shipping | Audits the diff for comments and lint/type suppressions, fixes workarounds at the root cause, and encodes constraint comments into types/tests/lint rules. Adapted from `backnotprop/pstack`. | [`SKILL.md`](.agents/skills/no-comments/SKILL.md) |
 | `code-review` | Completed feature, branch, or PR | Single focused pass over the diff and full touched files for bugs, security, edge cases, and spec fit—without redundant subagent loops or style nitpicks. | [`SKILL.md`](.agents/skills/code-review/SKILL.md) |
 | `wait-what` | When an explanation doesn't land | Re-pitches the last message with brief context in ASD-STE100 Simplified Technical English. From `mattpocock/skills`. | [`SKILL.md`](.agents/skills/wait-what/SKILL.md) |
+| `dev-workflow` | Full feature (explicitly invoked) | Sequences the full loop (`init-agents-md` → `grill-prompt` → research/plan/build/verify → `no-comments` → `code-review`). | [`SKILL.md`](.agents/skills/dev-workflow/SKILL.md) |
 
 ## Built-in Antigravity Capabilities Used
 
