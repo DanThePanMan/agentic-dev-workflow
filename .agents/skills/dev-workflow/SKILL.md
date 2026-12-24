@@ -32,3 +32,9 @@ repeating their rules here:
    any constraint comments.
 5. **Review:** Run `code-review` on the diff (and `blast-radius` if the change
    has risky downstream impact) and address any real issues found.
+
+If a situational skill clearly fits at any stage (e.g., `/architect` for tricky
+types/shape, `/figure-it-out` for a large migration, `/tdd` for test-first
+work, `/show-me-your-work` for long unattended runs, `/interrogate` for
+stress-testing, or `/unslop` for docs), briefly suggest it to the user—do not
+run it uninvited.
