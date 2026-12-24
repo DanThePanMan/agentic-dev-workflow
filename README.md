@@ -31,7 +31,21 @@ A lean set of Antigravity workspace skills in [`.agents/skills/`](.agents/skills
 > **Triggering:**
 > - **Auto-triggering (4 skills):** `init-agents-md`, `grill-prompt`, `no-comments`, and `code-review` can activate automatically when relevant (and run as part of `/dev-workflow`).
 > - **Manual-only (`disable-model-invocation: true`):** All 12 `pstack` skills (`create-verification-skill`, `maintain-verification-skill`, `blast-radius`, `correct`, `architect`, `figure-it-out`, `tdd`, `interrogate`, `show-me-your-work`, `ketchup`, `unslop`, `reflect`), plus `wait-what` and `dev-workflow`, only run when you explicitly invoke them (or when `/dev-workflow` calls `create-verification-skill` / `blast-radius`).
->
+
+### Situational Branches
+
+```text
+Need help with...
+├── Tricky types / module shape before coding  ──▶ /architect
+├── Large migration or open-ended multi-part   ──▶ /figure-it-out
+├── Bug fix / feature you want test-first      ──▶ /tdd
+├── Long unattended or overnight run           ──▶ /show-me-your-work
+├── Stress-testing a risky design or diff      ──▶ /blast-radius or /interrogate
+├── Catching up on a long chat                 ──▶ /ketchup
+├── Cleaning AI tells from docs / PRs          ──▶ /unslop
+└── Turning chat lessons into skill updates    ──▶ /reflect
+```
+
 > **Anytime / Ongoing:**
 > - **`wait-what`** — stop and get a plain-English (ASD-STE100) re-pitch.
 > - **`ketchup`** — catch up on what changed in a long chat and what's waiting on you.
