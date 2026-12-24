@@ -48,6 +48,19 @@ A lean set of Antigravity workspace skills in [`.agents/skills/`](.agents/skills
 | `wait-what` | When an explanation doesn't land | Re-pitches the last message with brief context in ASD-STE100 Simplified Technical English. From `mattpocock/skills`. | [`SKILL.md`](.agents/skills/wait-what/SKILL.md) |
 | `dev-workflow` | Full feature (explicitly invoked) | Sequences the full autonomous loop (`init-agents-md` → `grill-prompt` → research/plan/build/verify → `no-comments` → `code-review`). | [`SKILL.md`](.agents/skills/dev-workflow/SKILL.md) |
 
+### Situational Skills (Invoke On-Demand)
+
+| Skill | When to use | What it does | Link |
+| :--- | :--- | :--- | :--- |
+| `architect` | Non-trivial design / tricky shape | Sketches types, signatures, and module boundaries before writing code. From `backnotprop/pstack`. | [`SKILL.md`](.agents/skills/architect/SKILL.md) |
+| `figure-it-out` | Large migrations / open-ended work | Builds an auditable, hypothesis-driven playbook scaled to the task. From `backnotprop/pstack`. | [`SKILL.md`](.agents/skills/figure-it-out/SKILL.md) |
+| `tdd` | Bug fixes or test-first features | Enforces a red/green TDD loop when you want test-first or regression coverage. From `backnotprop/pstack`. | [`SKILL.md`](.agents/skills/tdd/SKILL.md) |
+| `interrogate` | Stress-testing a design or diff | Runs an adversarial review where only findings proven by a real run survive. From `backnotprop/pstack`. | [`SKILL.md`](.agents/skills/interrogate/SKILL.md) |
+| `show-me-your-work` | Long unattended / overnight runs | Logs a reviewable TSV decision trail (what, why, evidence, result). From `backnotprop/pstack`. | [`SKILL.md`](.agents/skills/show-me-your-work/SKILL.md) |
+| `ketchup` | Catching up in a long chat | Summarizes what changed since your last message and lists decisions waiting on you. From `backnotprop/pstack`. | [`SKILL.md`](.agents/skills/ketchup/SKILL.md) |
+| `unslop` | Docs, READMEs, PR descriptions | Cuts AI writing tells and filler from prose. From `backnotprop/pstack`. | [`SKILL.md`](.agents/skills/unslop/SKILL.md) |
+| `reflect` | Improving your own skills | Mines the current chat transcript for durable learnings and edits skills accordingly. From `backnotprop/pstack`. | [`SKILL.md`](.agents/skills/reflect/SKILL.md) |
+
 ## Built-in Antigravity Capabilities Used
 
 Rather than duplicating native capabilities in custom skills:
