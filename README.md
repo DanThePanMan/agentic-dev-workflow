@@ -16,7 +16,7 @@ A lean set of Antigravity workspace skills in [`.agents/skills/`](.agents/skills
         │          │
         ▼          │
   Antigravity Built-in:
-  research → /plan → build       (reads AGENTS.md automatically)
+  research → /plan → build       (reads AGENTS.md; optional: architect, figure-it-out, tdd, show-me-your-work)
         │
         ▼
   Verify (AGENTS.md + verify-*)  (agent drives real app/tests until passing)
@@ -25,12 +25,14 @@ A lean set of Antigravity workspace skills in [`.agents/skills/`](.agents/skills
     no-comments                  (strip workarounds, encode constraints into types/tests/lint)
         │
         ▼
-    code-review                  (high-signal pass; add blast-radius for risky diffs)
+    code-review                  (high-signal pass; optional: blast-radius, interrogate, unslop for docs)
 ```
 
 > **Anytime / Ongoing:**
 > - **`wait-what`** — stop and get a plain-English (ASD-STE100) re-pitch.
+> - **`ketchup`** — catch up on what changed in a long chat and what's waiting on you.
 > - **`correct`** — when an agent repeats a mistake in a repo, lock in a structural fix (architecture → types → lint → test) so it cannot happen again.
+> - **`reflect`** — mine the chat transcript for durable learnings and update your skills.
 > - **`maintain-verification-skill`** — audit and re-sync a repo's `verify-*` skill and feature map after the app evolves.
 
 ## Skills
