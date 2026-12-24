@@ -28,6 +28,10 @@ A lean set of Antigravity workspace skills in [`.agents/skills/`](.agents/skills
     code-review                  (high-signal pass; optional: blast-radius, interrogate, unslop for docs)
 ```
 
+> **Triggering:**
+> - **Auto-triggering (4 skills):** `init-agents-md`, `grill-prompt`, `no-comments`, and `code-review` can activate automatically when relevant (and run as part of `/dev-workflow`).
+> - **Manual-only (`disable-model-invocation: true`):** All 12 `pstack` skills (`create-verification-skill`, `maintain-verification-skill`, `blast-radius`, `correct`, `architect`, `figure-it-out`, `tdd`, `interrogate`, `show-me-your-work`, `ketchup`, `unslop`, `reflect`), plus `wait-what` and `dev-workflow`, only run when you explicitly invoke them (or when `/dev-workflow` calls `create-verification-skill` / `blast-radius`).
+>
 > **Anytime / Ongoing:**
 > - **`wait-what`** — stop and get a plain-English (ASD-STE100) re-pitch.
 > - **`ketchup`** — catch up on what changed in a long chat and what's waiting on you.
